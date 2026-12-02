@@ -36,7 +36,7 @@ TEXT = {
     "id": {
         "chapters": "Bab", "sources": "Sumber", "col_chapter": "Bab", "col_summary": "Isi",
         "only": "hanya bahasa Inggris",
-        "ph_title": "Belum tersedia dalam Bahasa Indonesia",
+        "ph_title": "Belum tersedia dalam bahasa Indonesia",
         "ph_body": "Sejauh ini bab ini baru ditulis dalam bahasa Inggris.",
         "ph_read": "Baca dalam bahasa Inggris",
         "ph_help": "Ingin membantu menerjemahkannya? [Panduan kontribusi]({url}) menjelaskan caranya.",
@@ -86,8 +86,13 @@ def page_for(ch: dict, lang: str) -> str:
     return rel(f) if f else f"{lang}/untranslated/{ch['slug']}.qmd"
 
 
+def numbered(ch: dict, lang: str) -> str:
+    """'Chapter 1: Title' / 'Bab 1: Judul', as the chapters title themselves."""
+    return f"{TEXT[lang]['col_chapter']} {ch['n']}: {ch['title'][lang]}"
+
+
 def nav_label(ch: dict, lang: str) -> str:
-    label = f"{ch['n']}. {ch['title'][lang]}"
+    label = numbered(ch, lang)
     if not ch["files"][lang]:
         label += f' <span class="nav-untranslated">({TEXT[lang]["only"]})</span>'
     return label
@@ -100,7 +105,7 @@ def placeholder(ch: dict, lang: str, repo_url: str) -> str:
     title = ch["title"][lang]
     return (f"---\ntitle: {q(title)}\nuntranslated-of: {real}\nsearch: false\ntoc: false\nrepo-actions: false\n"
             f"# Written by tools/prepare.py because {real} has no {lang} version yet. Do not edit.\n---\n\n"
-            f"# {ch['n']}. {title}\n\n"
+            f"# {numbered(ch, lang)}\n\n"
             f"::: {{.callout-note}}\n## {t['ph_title']}\n\n{t['ph_body']}\n\n"
             f"**[{t['ph_read']}](../../{real}){{hreflang=\"{OTHER[lang]}\"}}**\n\n"
             f"{t['ph_help'].format(url=contributing)}\n:::\n")

@@ -1,6 +1,6 @@
 # Berkontribusi
 
-Terima kasih atas bantuan Anda. Koreksi, bab baru, dan terjemahan sangat diterima, dalam Bahasa Indonesia
+Terima kasih atas bantuan Anda. Koreksi, bab baru, dan terjemahan sangat diterima, dalam bahasa Indonesia
 atau bahasa Inggris. English: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Untuk perbaikan kecil (salah ketik, tautan rusak), sunting file langsung di GitHub dan buka pull request.

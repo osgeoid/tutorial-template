@@ -65,7 +65,7 @@ Code under the [MIT licence](LICENSE); text and figures under [CC BY 4.0](LICENS
 
 Tutorial dari [OSGeo Indonesia](https://osgeo.id/). English: [README.md](README.md).
 
-**Baca di [{url.removeprefix('https://').rstrip('/')}]({url})**, dalam Bahasa Indonesia atau bahasa Inggris.
+**Baca di [{url.removeprefix('https://').rstrip('/')}]({url})**, dalam bahasa Indonesia atau bahasa Inggris.
 
 ## Menjalankan bab-bab
 
