@@ -143,8 +143,9 @@ def main() -> None:
         led.write_text(s[:s.index("| L1 |")], encoding="utf-8")
         print("removed the example chapters, the sample data and their ledger rows")
 
+    number = "01" if args.remove_examples else "03"      # the first free place after any example chapters
     print(f"\nDone. Next:\n  1. edit en/index.qmd and id/index.qmd\n"
-          f"  2. python tools/new_chapter.py 01 <name> \"<title>\"\n"
+          f"  2. python tools/new_chapter.py {number} <name> \"<title>\"\n"
           f"  3. python tools/site.py preview\n"
           f"  4. on GitHub: Settings > Pages > Source: GitHub Actions; the site will be at {url}")
 

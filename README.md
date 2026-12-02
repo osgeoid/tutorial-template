@@ -20,7 +20,8 @@ Bahasa Indonesia: [README.id.md](README.id.md). See it working: [osgeo.id/tutori
    are needed. Add `--remove-examples` to delete the two example chapters.
 3. Create the environment: `conda env create -f environment.yml`, then add what your chapters need.
 4. Start a chapter: `python tools/new_chapter.py 01 data "Getting the data"` (add `--lang id` to write
-   in Indonesian first).
+   in Indonesian first). The number is the chapter's place in the tutorial: use `01` if you removed the
+   example chapters, or `03` if you kept them.
 5. Write it, run it from top to bottom, and look at the site while you work:
    `python tools/site.py preview`.
 6. Push. In the repository's **Settings > Pages**, set **Source** to **GitHub Actions** once; after that

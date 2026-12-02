@@ -20,7 +20,8 @@ English: [README.md](README.md). Lihat contohnya: [osgeo.id/tutorial-template](h
    yang memerlukannya. Tambahkan `--remove-examples` untuk menghapus dua bab contoh.
 3. Buat environment: `conda env create -f environment.yml`, lalu tambahkan paket yang diperlukan bab-bab Anda.
 4. Mulai sebuah bab: `python tools/new_chapter.py 01 data "Mengambil data" --lang id` (tanpa `--lang id`
-   untuk menulis dalam bahasa Inggris lebih dulu).
+   untuk menulis dalam bahasa Inggris lebih dulu). Nomornya adalah urutan bab dalam tutorial: pakai `01`
+   jika bab contoh sudah dihapus, atau `03` jika masih ada.
 5. Tulis babnya, jalankan dari atas ke bawah, dan lihat situsnya sambil bekerja: `python tools/site.py preview`.
 6. Push. Di **Settings > Pages** repositori, atur **Source** menjadi **GitHub Actions** sekali saja; setelah
    itu setiap push ke `main` menerbitkan situsnya.
