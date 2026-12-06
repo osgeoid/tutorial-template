@@ -44,6 +44,7 @@ lebih baru di PATH.
 | Pemeriksaan | Tautan dan jangkar yang rusak, tautan bahasa yang hilang, gambar tanpa teks alternatif, notebook yang terlalu besar | `tools/check_site.py`, `tools/check_size.py` |
 | Penerbitan | Merender, memeriksa, dan menerbitkan pada setiap push ke `main`; membangun dan memeriksa pull request tanpa menerbitkannya | `.github/workflows/publish.yml` |
 | Tampilan osgeo.id | Huruf, warna, navbar, dan footer osgeo.id | `assets/` |
+| Statistik pengunjung | Banner persetujuan dan Google Analytics osgeo.id, dimuat dari osgeo.id sendiri, sehingga satu pilihan berlaku untuk seluruh situs dan Analytics menampilkan total per tutorial. Dikelola di [osgeoid.github.io](https://github.com/osgeoid/osgeoid.github.io/blob/master/assets/js/consent.js); tidak perlu disiapkan. Hanya berjalan di osgeo.id, tidak di pratinjau | `_quarto.yml` (`include-after-body`) |
 
 ## Cara kerjanya
 

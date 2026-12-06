@@ -45,6 +45,7 @@ on your PATH.
 | Checks | Broken links and anchors, missing language links, images without alternative text, oversized notebooks | `tools/check_site.py`, `tools/check_size.py` |
 | Publishing | Renders, checks and publishes on every push to `main`; builds and checks pull requests without publishing | `.github/workflows/publish.yml` |
 | osgeo.id look | Fonts, colours, navbar and footer of osgeo.id | `assets/` |
+| Visitor statistics | The consent banner and Google Analytics of osgeo.id, loaded from osgeo.id itself, so one choice covers the whole site and Analytics shows totals per tutorial. Maintained in [osgeoid.github.io](https://github.com/osgeoid/osgeoid.github.io/blob/master/assets/js/consent.js); nothing to set up. Runs only on osgeo.id, not in a preview | `_quarto.yml` (`include-after-body`) |
 
 ## How it fits together
 
