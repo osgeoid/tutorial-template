@@ -55,6 +55,22 @@ Each chapter follows the same order, so readers know where to look:
 6. **Troubleshooting**, as a table of symptom, cause and fix.
 7. **What comes next**, one or two sentences linking to the next chapter.
 
+### Titles
+
+Use a standard, descriptive title that names the subject or the method. Do not use poetic titles, metaphors or
+wordplay. Readers scan titles in menus and search results, and a plain title tells them what the page is about. It is
+also easier to translate.
+
+The rule covers the title of the tutorial, the chapters and their file names, the section headings, and the titles of
+maps and charts, in both languages.
+
+| Instead of | Write |
+|---|---|
+| Shapes of the land | Landform classification |
+| How far can we trust it? | Accuracy assessment |
+| Let it rain (a section) | Calculate the rivers |
+| Zero is not flat (a map) | Geoid height in Indonesia |
+
 ## 3. Boxes from plain text
 
 The boxes on these pages are drawn at render time from a bold lead-in at the start of a paragraph.
