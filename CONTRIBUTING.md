@@ -26,6 +26,9 @@ the site in your browser and reloads it as you save.
 - Follow the shape and house style in Chapter 2, "Writing a chapter": front matter with `glance`,
   learning objectives, numbered sections, "Look before moving on" after outputs, a checkpoint at the
   end, troubleshooting, what comes next.
+- **Use plain titles.** The titles of the tutorial, chapters, sections, maps and charts name the subject or the
+  method: "Landform classification", not "Shapes of the land". No poetic titles, metaphors or wordplay. File names
+  follow the title.
 - **Measure it or cite it.** Every number and fact comes from a cell output in the same chapter or
   from a row of `ledger.md`, cited in the text as "ledger L1". Add the row first, then the sentence.
 - Give every figure alternative text: a `#| fig-alt: "..."` line at the top of the cell that draws it.

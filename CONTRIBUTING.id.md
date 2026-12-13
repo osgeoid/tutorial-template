@@ -27,6 +27,9 @@ membuka situs di peramban dan memuatnya ulang setiap kali Anda menyimpan file.
 - Ikuti susunan dan gaya penulisan di Bab 2, "Writing a chapter": front matter dengan `glance`, tujuan
   pembelajaran, bagian bernomor, "Lihat dulu sebelum lanjut" setelah keluaran, checkpoint di akhir,
   pemecahan masalah, dan bagian selanjutnya.
+- **Pakai judul yang lugas.** Judul tutorial, bab, bagian, peta, dan grafik menyebutkan topik atau metodenya:
+  "Klasifikasi bentuk lahan", bukan "Wajah-wajah bumi". Jangan memakai judul puitis, metafora, atau permainan kata.
+  Nama file mengikuti judulnya.
 - **Ukur atau kutip.** Setiap angka dan fakta berasal dari keluaran sel di bab yang sama atau dari baris
   `ledger.md`, dirujuk dalam teks sebagai "ledger L1". Tambahkan barisnya dulu, baru kalimatnya.
 - Beri setiap gambar teks alternatif: baris `#| fig-alt: "..."` di awal sel yang menggambarnya.
