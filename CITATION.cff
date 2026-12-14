@@ -9,5 +9,5 @@ authors:
 repository-code: "https://github.com/osgeoid/tutorial-template"
 url: "https://osgeo.id/tutorial-template/"
 license:
-  - MIT
+  - MPL-2.0
   - CC-BY-4.0

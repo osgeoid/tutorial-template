@@ -72,5 +72,5 @@ reason, keep data and large outputs outside the synced folder.
 ## Contributing and licence
 
 Writing, translating and checking are described in [CONTRIBUTING.md](CONTRIBUTING.md) and in the
-example Chapter 2. Code is under the [MIT licence](LICENSE); text and figures under
+example Chapter 2. Code is under the [Mozilla Public License 2.0](LICENSE); text and figures under
 [CC BY 4.0](LICENSE-CONTENT.md).

@@ -59,7 +59,7 @@ Corrections, new chapters and translations are welcome: see [CONTRIBUTING.md](CO
 
 ## Licence
 
-Code under the [MIT licence](LICENSE); text and figures under [CC BY 4.0](LICENSE-CONTENT.md).
+Code under the [Mozilla Public License 2.0](LICENSE); text and figures under [CC BY 4.0](LICENSE-CONTENT.md).
 """,
         "README.id.md": f"""# {title_id}
 
@@ -81,7 +81,7 @@ Koreksi, bab baru, dan terjemahan sangat diterima: lihat [CONTRIBUTING.id.md](CO
 
 ## Lisensi
 
-Kode berlisensi [MIT](LICENSE); teks dan gambar berlisensi [CC BY 4.0](LICENSE-CONTENT.md).
+Kode berlisensi [Mozilla Public License 2.0](LICENSE); teks dan gambar berlisensi [CC BY 4.0](LICENSE-CONTENT.md).
 """,
     }
 
@@ -127,9 +127,6 @@ def main() -> None:
     for rel, text in readmes(title_en, title_id, repo, url).items():
         (ROOT / rel).write_text(text, encoding="utf-8")
         print(f"wrote {rel}")
-    lic = ROOT / "LICENSE"
-    lic.write_text(re.sub(r"Copyright \(c\) (\d{4}) .*", rf"Copyright (c) \1 {author}",
-                          lic.read_text(encoding="utf-8")), encoding="utf-8")
 
     if args.remove_examples:
         for p in [*ROOT.glob("en/0[12]-*"), *ROOT.glob("id/0[12]-*")]:

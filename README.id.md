@@ -71,4 +71,4 @@ yang sama, simpan data dan keluaran besar di luar folder yang tersinkron.
 ## Kontribusi dan lisensi
 
 Cara menulis, menerjemahkan, dan memeriksa dijelaskan di [CONTRIBUTING.id.md](CONTRIBUTING.id.md) dan di
-Bab 2 contoh. Kode berlisensi [MIT](LICENSE); teks dan gambar berlisensi [CC BY 4.0](LICENSE-CONTENT.md).
+Bab 2 contoh. Kode berlisensi [Mozilla Public License 2.0](LICENSE); teks dan gambar berlisensi [CC BY 4.0](LICENSE-CONTENT.md).
