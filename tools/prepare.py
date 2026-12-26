@@ -14,8 +14,10 @@ Everything it writes is generated, gitignored and rewritten on each run:
   en/sources.qmd, id/...      the sources page, from ledger.md, when that file exists
 """
 import json
+import os
 import re
 import shutil
+import stat
 import sys
 
 import yaml
@@ -134,6 +136,12 @@ def sources_pages(has_ledger: bool) -> None:
                     f"# {title}\n\n{intro}\n\n" + "\n".join(out) + "\n")
 
 
+def _writable_retry(func, path, _exc):
+    """rmtree helper: Windows refuses to delete a read-only file or folder (OneDrive often sets the flag)."""
+    os.chmod(path, stat.S_IWRITE)
+    func(path)
+
+
 def main() -> None:
     tut, quarto = load_tutorial(), load_quarto()
     repo_url = (quarto.get("website") or {}).get("repo-url", "")
@@ -161,7 +169,7 @@ def main() -> None:
                 if f.name not in keep:
                     f.unlink()
             if not keep:
-                shutil.rmtree(folder)
+                shutil.rmtree(folder, onexc=_writable_retry)
 
     # Navigation.
     left, sidebars = [], []

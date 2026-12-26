@@ -6,6 +6,19 @@ toc: false
 
 # Templat tutorial
 
+<!-- Citra hero, seperti di halaman beranda tutorial OSGeo Indonesia lainnya: pita 1800 x 517 px yang digambar
+dari data tutorial itu sendiri oleh sebuah skrip (figures/hero.py di repositori-repositori itu), disimpan sebagai
+assets/hero/hero.webp. Tulis satu baris di bawah judul seperti contoh di bawah, hapus tanda komentarnya, dan beri
+citra itu keterangan yang menyatakan apa yang ditampilkannya dan dari mana datanya, serta fig-alt untuk pembaca yang
+tidak dapat melihatnya.
+
+::: {.lead}
+Satu baris tentang apa yang dikerjakan tutorial ini
+:::
+
+![Apa yang ditampilkan citra ini, datanya, dan sumbernya.](../assets/hero/hero.webp){.hero fig-alt="Apa yang akan dilihat pembaca."}
+-->
+
 Ini adalah titik awal untuk tutorial dari OSGeo Indonesia. Bentuknya situs web berisi bab-bab; setiap bab
 berupa notebook Jupyter yang ditampilkan bersama keluarannya atau halaman biasa, dalam bahasa Inggris, dalam
 Bahasa Indonesia, atau keduanya. Ganti halaman ini dengan pengantar tutorial Anda sendiri: apa yang diajarkan,

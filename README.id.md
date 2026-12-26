@@ -39,11 +39,12 @@ lebih baru di PATH.
 | Pelacakan terjemahan | Setiap terjemahan mencatat versi sumber yang diterjemahkannya. Jika sumbernya berubah, terjemahan itu ditandai usang dan halamannya menampilkan pemberitahuan | `tools/translations.py`, `assets/translation-status.lua` |
 | Kotak dari teks biasa | Pembuka tebal ("**Tujuan pembelajaran.**", "**Sel lambat**", "**Lihat dulu sebelum lanjut.**" dan padanan bahasa Inggrisnya) menjadi kotak berwarna di situs; notebook tetap berisi teks biasa | `assets/callouts.lua` |
 | Sekilas | Apa yang dibangun bab, apa yang diperlukan, berapa lama waktunya, dan tingkatnya, dari front matter, dalam bahasa halaman | `assets/glance.lua` |
-| Ledger sumber | Setiap fakta yang tidak dihitung di dalam bab memiliki baris MEASURED atau CITED; "ledger L1" dalam teks menaut ke baris itu di halaman sumber | `ledger.md`, `assets/ledger-links.lua` |
+| Ledger sumber | Setiap fakta yang tidak dihitung di dalam bab memiliki baris MEASURED atau CITED; "ledger L1" dalam teks, dan setiap ID dalam daftar seperti "ledger L1, L2", menaut ke baris itu di halaman sumber | `ledger.md`, `assets/ledger-links.lua` |
 | Kerangka bab | Bab baru dengan bagian-bagian standar, dalam salah satu bahasa | `tools/new_chapter.py` |
 | Pemeriksaan | Tautan dan jangkar yang rusak, tautan bahasa yang hilang, gambar tanpa teks alternatif, notebook yang terlalu besar | `tools/check_site.py`, `tools/check_size.py` |
 | Penerbitan | Merender, memeriksa, dan menerbitkan pada setiap push ke `main`; membangun dan memeriksa pull request tanpa menerbitkannya | `.github/workflows/publish.yml` |
 | Tampilan osgeo.id | Huruf, warna, navbar, dan footer osgeo.id | `assets/` |
+| Citra hero | Pita 1800 x 517 px di bagian atas halaman beranda, digambar dari data tutorial, dengan keterangan; kode sebaris yang terlipat dan tabel yang dapat digeser ke samping di ponsel | `assets/css/tutorial.scss`; contoh dalam komentar di `en/index.qmd` dan `id/index.qmd` |
 | Statistik pengunjung | Banner persetujuan dan Google Analytics osgeo.id, dimuat dari osgeo.id sendiri, sehingga satu pilihan berlaku untuk seluruh situs dan Analytics menampilkan total per tutorial. Dikelola di [osgeoid.github.io](https://github.com/osgeoid/osgeoid.github.io/blob/master/assets/js/consent.js); tidak perlu disiapkan. Hanya berjalan di osgeo.id, tidak di pratinjau | `_quarto.yml` (`include-after-body`) |
 
 ## Cara kerjanya

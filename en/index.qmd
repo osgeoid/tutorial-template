@@ -6,6 +6,18 @@ toc: false
 
 # Tutorial template
 
+<!-- A hero image, as on the home pages of the other OSGeo Indonesia tutorials: a strip 1800 x 517 px drawn from
+the tutorial's own data by a script (figures/hero.py in those repositories), saved as assets/hero/hero.webp. Put a
+line under the title such as the one below, take out the comment marks, and give the image a caption that says
+what it shows and where the data come from, and a fig-alt for readers who cannot see it.
+
+::: {.lead}
+One line on what the tutorial does
+:::
+
+![What the image shows, its data and their source.](../assets/hero/hero.webp){.hero fig-alt="What a reader would see."}
+-->
+
 This is the starting point for a tutorial by OSGeo Indonesia. It is a website of chapters, each a Jupyter
 notebook shown with its outputs or a plain page, in English, in Bahasa Indonesia or in both. Replace this
 page with an introduction to your own tutorial: what it teaches, who it is for, and what readers need

@@ -40,11 +40,12 @@ on your PATH.
 | Translation tracking | Each translation records which version of its source it was made from. When the source changes, the translation is listed as stale and its page shows a notice | `tools/translations.py`, `assets/translation-status.lua` |
 | Boxes from plain text | A bold lead-in ("**Learning objectives.**", "**Slow cell**", "**Look before moving on.**" and their Indonesian forms) becomes a coloured box on the website; the notebook keeps plain text | `assets/callouts.lua` |
 | At a glance | What the chapter builds, what it needs, how long it takes and its level, from the front matter, in the page's language | `assets/glance.lua` |
-| Source ledger | Every fact not computed in the chapter has a MEASURED or CITED row; "ledger L1" in the text links to it on the sources page | `ledger.md`, `assets/ledger-links.lua` |
+| Source ledger | Every fact not computed in the chapter has a MEASURED or CITED row; "ledger L1" in the text, and every ID of a list such as "ledger L1, L2", links to it on the sources page | `ledger.md`, `assets/ledger-links.lua` |
 | Chapter scaffold | A new chapter with the standard sections, in either language | `tools/new_chapter.py` |
 | Checks | Broken links and anchors, missing language links, images without alternative text, oversized notebooks | `tools/check_site.py`, `tools/check_size.py` |
 | Publishing | Renders, checks and publishes on every push to `main`; builds and checks pull requests without publishing | `.github/workflows/publish.yml` |
 | osgeo.id look | Fonts, colours, navbar and footer of osgeo.id | `assets/` |
+| Hero image | A strip 1800 x 517 px at the top of the home pages, drawn from the tutorial's data, with a caption; inline code that wraps and tables that scroll sideways on a phone | `assets/css/tutorial.scss`; a commented example in `en/index.qmd` and `id/index.qmd` |
 | Visitor statistics | The consent banner and Google Analytics of osgeo.id, loaded from osgeo.id itself, so one choice covers the whole site and Analytics shows totals per tutorial. Maintained in [osgeoid.github.io](https://github.com/osgeoid/osgeoid.github.io/blob/master/assets/js/consent.js); nothing to set up. Runs only on osgeo.id, not in a preview | `_quarto.yml` (`include-after-body`) |
 
 ## How it fits together
